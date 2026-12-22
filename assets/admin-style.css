@@ -1,0 +1,108 @@
+/* SB common admin design — scoped to the settings page. */
+.sbspamguard-admin-wrap { --sb-text:#1e293b; --sb-muted:#64748b; --sb-line:#dce3ec; --sb-accent:#385b91; max-width:1440px; margin:24px 20px 24px 0; color:var(--sb-text); }
+.sbspamguard-admin-wrap *, .sbspamguard-admin-wrap *::before, .sbspamguard-admin-wrap *::after { box-sizing:border-box; }
+.sbspamguard-admin-wrap .sbspamguard-header { background:linear-gradient(135deg,#eef4fc,#f8fafc 72%); border:1px solid #d9e3f0; border-radius:14px; padding:20px 24px; margin-bottom:20px; }
+.sbspamguard-admin-wrap .sbspamguard-header-top { display:flex; align-items:flex-start; justify-content:space-between; gap:24px; }
+.sbspamguard-admin-wrap .sbspamguard-header-main { display:flex; align-items:center; gap:16px; flex:1 1 auto; min-width:0; }
+.sbspamguard-admin-wrap .sbspamguard-header-main > div { min-width:0; }
+.sbspamguard-admin-wrap .sbspamguard-release-info { flex:0 1 auto; min-width:0; display:flex; flex-direction:column; align-items:flex-end; text-align:right; gap:3px; font-size:12px; line-height:1.5; color:#64748b; overflow-wrap:anywhere; }
+.sbspamguard-admin-wrap .sbspamguard-release-info a { display:block; text-decoration:none; }
+.sbspamguard-admin-wrap .sbspamguard-release-info a:hover { text-decoration:underline; }
+.sbspamguard-admin-wrap .sbspamguard-support-label { margin-top:3px; }
+.sbspamguard-admin-wrap .sbspamguard-header-icon { width:64px; height:64px; flex:0 0 64px; display:grid; place-items:center; font-size:30px; color:#385b91; border:1px solid #d6e2f3; background:#fff; border-radius:12px; }
+.sbspamguard-admin-wrap .sbspamguard-eyebrow { font-size:10px; font-weight:700; letter-spacing:1.5px; color:#64748b; margin-bottom:5px; }
+.sbspamguard-admin-wrap .sbspamguard-header h1 { padding:0; margin:0; font-size:26px; line-height:1.35; font-weight:700; color:#1e293b; }
+.sbspamguard-admin-wrap .sbspamguard-version { display:inline-block; vertical-align:middle; font-size:12px; font-weight:600; padding:3px 9px; border:1px solid #d6e2f3; background:#fff; color:#385b91; border-radius:20px; white-space:nowrap; }
+.sbspamguard-admin-wrap .sbspamguard-desc { margin:7px 0 0; font-size:14px; color:#475569; }
+.sbspamguard-admin-wrap .sbspamguard-header-meta { margin-top:18px; padding-top:13px; border-top:1px solid #e4eaf2; font-size:12px; color:#64748b; }
+.sbspamguard-admin-wrap a { color:#385b91; }
+.sbspamguard-admin-wrap .sbspamguard-header-meta a { white-space:nowrap; text-decoration:underline; text-underline-offset:2px; }
+.sbspamguard-admin-wrap .sbspamguard-external-arrow { display:inline-block; font-family:Arial,sans-serif; font-size:12px; line-height:1; text-decoration:none; margin-left:2px; color:#385b91; }
+.sbspamguard-admin-wrap .sbspamguard-release-info a:focus-visible, .sbspamguard-admin-wrap .sbspamguard-header-meta a:focus-visible { outline:2px solid #385b91; outline-offset:3px; }
+.sbspamguard-admin-wrap .sbspamguard-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin-bottom:20px; }
+.sbspamguard-admin-wrap .sbspamguard-stat { display:flex; flex-direction:column; gap:8px; min-width:0; padding:18px 20px; background:#fff; border:1px solid var(--sb-line); border-radius:12px; }
+.sbspamguard-admin-wrap .sbspamguard-stat span { color:var(--sb-muted); font-size:12px; }
+.sbspamguard-admin-wrap .sbspamguard-stat strong { font-size:22px; line-height:1.35; color:#273c59; overflow-wrap:anywhere; }
+.sbspamguard-admin-wrap .sbspamguard-stat small { margin-left:5px; font-size:13px; font-weight:500; }
+.sbspamguard-admin-wrap .sbspamguard-card { background:#fff; border:1px solid var(--sb-line); border-radius:12px; padding:24px; margin:0 0 18px; box-shadow:0 2px 5px rgba(30,41,59,.035); }
+.sbspamguard-admin-wrap .sbspamguard-card h2 { font-size:17px; color:var(--sb-text); font-weight:700; margin:0 0 8px; line-height:1.5; }
+.sbspamguard-admin-wrap .sbspamguard-card-head { border-bottom:1px solid #e8edf3; padding-bottom:15px; margin-bottom:18px; }
+.sbspamguard-admin-wrap .sbspamguard-card-head p, .sbspamguard-admin-wrap .description { margin:0; font-size:13px; color:#64748b; line-height:1.7; }
+.sbspamguard-admin-wrap .sbspamguard-field-label { display:block; font-weight:600; margin:0 0 8px; }
+.sbspamguard-admin-wrap input[type=text], .sbspamguard-admin-wrap input[type=password], .sbspamguard-admin-wrap input[type=number], .sbspamguard-admin-wrap select, .sbspamguard-admin-wrap input[type=file] { height:42px; min-height:42px; padding:0 12px; border:1px solid #cbd5e1; border-radius:7px; background:#fff; color:var(--sb-text); max-width:100%; margin:0; }
+.sbspamguard-admin-wrap input[type=file] { padding:6px; width:min(100%,480px); line-height:28px; }
+.sbspamguard-admin-wrap input[type=file]::file-selector-button { height:28px; border:0; border-radius:4px; background:#eaf0f8; color:#334b6b; padding:0 10px; margin-right:10px; cursor:pointer; }
+.sbspamguard-admin-wrap textarea { width:100%; min-height:260px; padding:12px 14px; border:1px solid #cbd5e1; border-radius:8px; background:#fcfdff; color:var(--sb-text); font:inherit; font-size:14px; line-height:1.7; resize:vertical; }
+.sbspamguard-admin-wrap textarea + .description { margin-top:8px; }
+.sbspamguard-admin-wrap input:not([type=submit]):focus, .sbspamguard-admin-wrap textarea:focus, .sbspamguard-admin-wrap select:focus { border-color:#6587b9; box-shadow:0 0 0 3px rgba(75,112,170,.14); outline:none; }
+.sbspamguard-admin-wrap .button { display:inline-flex; align-items:center; justify-content:center; height:auto; min-height:42px; padding:0 18px; line-height:1.4; font-size:13px; font-weight:600; border-radius:7px; border-color:#c5d1e1; color:#334b6b; background:#f6f8fc; white-space:nowrap; max-width:100%; }
+.sbspamguard-admin-wrap .button:hover { background:#e8eff9; border-color:#9aafcd; color:#243e62; }
+.sbspamguard-admin-wrap .button-primary { background:var(--sb-accent); border-color:var(--sb-accent); color:#fff; }
+.sbspamguard-admin-wrap .button-primary:hover, .sbspamguard-admin-wrap .button-primary:focus { background:#284875; border-color:#284875; color:#fff; }
+.sbspamguard-admin-wrap .sbspamguard-actions, .sbspamguard-admin-wrap .sbspamguard-file-row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:16px; }
+.sbspamguard-admin-wrap .sbspamguard-file-row { margin-top:0; }
+.sbspamguard-admin-wrap .form-table { margin:0; }
+.sbspamguard-admin-wrap .form-table th { padding:12px 16px 12px 0; width:180px; color:var(--sb-text); }
+.sbspamguard-admin-wrap .form-table td { padding:10px 0; }
+.sbspamguard-admin-wrap .form-table .regular-text { width:480px; }
+.sbspamguard-admin-wrap .form-table .description { margin-top:7px; }
+.sbspamguard-admin-wrap .submit { padding:0; margin:18px 0 0; }
+.sbspamguard-admin-wrap .notice.inline { margin:0 0 16px; border-radius:5px; overflow-wrap:anywhere; }
+.sbspamguard-admin-wrap .sbspamguard-help { background:#f5f7fb; padding:13px 16px; border-radius:8px; color:#526179; line-height:1.7; margin:20px 0 0; }
+.sbspamguard-admin-wrap .sbspamguard-info-box ul { list-style:disc; margin:12px 0 0 20px; color:#475569; line-height:1.75; }
+.sbspamguard-admin-wrap .sbspamguard-footer { font-size:12px; color:#64748b; text-align:center; margin:20px 0; padding-top:16px; border-top:1px solid var(--sb-line); }
+@media(max-width:782px) {
+ .sbspamguard-admin-wrap { margin:16px 10px 16px 0; }
+ .sbspamguard-admin-wrap .sbspamguard-header, .sbspamguard-admin-wrap .sbspamguard-card { padding:18px; }
+ .sbspamguard-admin-wrap .sbspamguard-header-top { flex-direction:column; gap:16px; }
+ .sbspamguard-admin-wrap .sbspamguard-header-main { width:100%; }
+ .sbspamguard-admin-wrap .sbspamguard-release-info { align-self:flex-end; max-width:100%; }
+ .sbspamguard-admin-wrap .sbspamguard-stats { grid-template-columns:1fr; gap:9px; }
+ .sbspamguard-admin-wrap .sbspamguard-stat { padding:14px 16px; }
+ .sbspamguard-admin-wrap .sbspamguard-header h1 { font-size:21px; }
+ .sbspamguard-admin-wrap .form-table th { padding:10px 0 4px; }
+ .sbspamguard-admin-wrap .form-table td { padding:4px 0 12px; }
+ .sbspamguard-admin-wrap .form-table .regular-text { width:100%; }
+}
+
+@media(max-width:360px) { .sbspamguard-admin-wrap .sbspamguard-header-main { gap:10px; } .sbspamguard-admin-wrap .sbspamguard-header-icon { width:42px; height:42px; flex-basis:42px; font-size:24px; } }
+
+/* B-style page navigation and scoped board settings. */
+.sbspamguard-admin-wrap .sbspamguard-website {font-weight:600; margin-bottom:6px; color:#385b91; white-space:nowrap;}
+.sbspamguard-admin-wrap .sbspamguard-tabs,.sbspamguard-admin-wrap .sbspamguard-anchors {display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px;}
+.sbspamguard-admin-wrap .sbspamguard-tabs .button {min-height:42px;}
+.sbspamguard-admin-wrap .sbspamguard-anchors .button {min-height:34px; font-weight:500; background:#fff; padding:0 12px;}
+.sbspamguard-admin-wrap .sbspamguard-anchors .button:hover {background:#e8eff9;}
+.sbspamguard-admin-wrap .sbspamguard-card[id] {scroll-margin-top:48px;}
+.sbspamguard-admin-wrap .sbspamguard-check-grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 20px; margin:10px 0 18px;}
+.sbspamguard-admin-wrap .sbspamguard-check-grid label {padding:10px 12px; background:#f8fafc; border:1px solid #e4eaf2; border-radius:7px; display:flex; align-items:center; gap:6px;}
+.sbspamguard-admin-wrap .sbspamguard-check-grid input {flex-shrink:0; margin:0;}
+.sbspamguard-admin-wrap .sbspamguard-card input.regular-text {width:min(100%,480px);}
+@media(max-width:782px) {.sbspamguard-admin-wrap .sbspamguard-check-grid{grid-template-columns:1fr;} .sbspamguard-admin-wrap .sbspamguard-release-info{align-self:flex-end;}}
+
+/* Local search and sort tools on the blocked-word settings page only. */
+.sbspamguard-admin-wrap .sbspamguard-word-tools { margin:0 0 10px; }
+.sbspamguard-admin-wrap .sbspamguard-word-toolbar, .sbspamguard-admin-wrap .sbspamguard-word-search { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.sbspamguard-admin-wrap .sbspamguard-word-toolbar { justify-content:space-between; }
+.sbspamguard-admin-wrap .sbspamguard-word-search { flex:1; justify-content:flex-end; }
+.sbspamguard-admin-wrap .sbspamguard-word-search input { flex:1 1 160px; max-width:320px; min-width:100px; }
+.sbspamguard-admin-wrap .sbspamguard-word-toolbar .button { min-height:38px; padding:0 12px; }
+.sbspamguard-admin-wrap .sbspamguard-word-search input { height:38px; min-height:38px; }
+.sbspamguard-admin-wrap .sbspamguard-word-status { margin-top:8px; min-height:22px; }
+.sbspamguard-admin-wrap #sbspamguard_words::selection { background:#385b91; color:#fff; }
+@media(max-width:782px) { .sbspamguard-admin-wrap .sbspamguard-word-search { justify-content:flex-start; flex-basis:100%; } }
+
+/* Keep the Turnstile dashboard and documentation links comfortably separated. */
+.sbspamguard-admin-wrap .sbspamguard-ts-key-links { display:flex; align-items:center; flex-wrap:wrap; gap:10px 20px; }
+.sbspamguard-admin-wrap .sbspamguard-ts-key-links .button { margin:0; }
+
+/* Integration overview: separate plugin, protection and configuration states. */
+.sbspamguard-admin-wrap .sbspamguard-integration-table-wrap { overflow-x:auto; margin:14px 0 10px; }
+.sbspamguard-admin-wrap .sbspamguard-integration-table { min-width:680px; }
+.sbspamguard-admin-wrap .sbspamguard-integration-table th,
+.sbspamguard-admin-wrap .sbspamguard-integration-table td { vertical-align:middle; padding:12px; }
+.sbspamguard-admin-wrap .sbspamguard-integration-table thead th { font-weight:600; }
+.sbspamguard-admin-wrap .sbspamguard-integration-status { font-weight:600; }
+.sbspamguard-admin-wrap .sbspamguard-integration-on { color:#166534; }
+.sbspamguard-admin-wrap .sbspamguard-integration-off { color:#475569; }
+.sbspamguard-admin-wrap .sbspamguard-integration-wait { color:#92400e; }

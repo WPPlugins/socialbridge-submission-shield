@@ -1,0 +1,5 @@
+SocialBridge Submission Shield is derived from Spam Word Blocker 1.1.0 by Harshit Kumar (kumarharshit.in), GPL v2 or later.
+Original source: https://wordpress.org/plugins/spam-word-blocker/
+Modified by SocialBridge Development Team (소셜브릿지 개발팀), https://socialbridge.co.kr.
+Original copyright and license notices are retained. See LICENSE.txt.
+Former SB Spam Guard version 2.0.0 separates identifiers and stored settings from the original plugin.

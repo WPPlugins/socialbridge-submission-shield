@@ -1,0 +1,1700 @@
+# Translations template for SocialBridge Submission Shield.
+# Copyright (C) 2026 SocialBridge Development Team
+# This file is distributed under the same license as the SocialBridge
+# Submission Shield project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SocialBridge Submission Shield 2.0.11\n"
+"Report-Msgid-Bugs-To: starpulse1973@gmail.com\n"
+"POT-Creation-Date: 2026-12-15 11:45+0000\n"
+"PO-Revision-Date: 2026-12-15 11:45+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: includes-boards.php:284 socialbridge-submission-shield.php:421
+msgid " items"
+msgstr ""
+
+#: includes-spam-control.php:51 includes-spam-control.php:52
+msgid " seconds"
+msgstr ""
+
+#: includes-spam-control.php:51
+msgid " submissions allowed"
+msgstr ""
+
+#: includes-boards.php:72
+msgid "%1$s (Blocked words: %2$s)"
+msgstr ""
+
+#: includes-import.php:195
+#, python-format
+msgid "%d items (showing up to 30)"
+msgstr ""
+
+#: includes-boards.php:285
+msgid ""
+". Comment integration is based on public source code and must be tested "
+"with your installed version."
+msgstr ""
+
+#: includes-turnstile.php:113 includes-turnstile.php:210
+msgid ""
+"A server-side outage could not be confirmed. Security verification is "
+"still required."
+msgstr ""
+
+#: includes-boards.php:260 includes-integrations.php:103
+#: includes-migration.php:30 includes-spam-control.php:38
+#: includes-spam-control.php:46 includes-spam-control.php:75
+#: includes-turnstile.php:124 includes-turnstile.php:251
+#: socialbridge-submission-shield.php:349
+msgid "Access denied."
+msgstr ""
+
+#: socialbridge-submission-shield.php:422
+msgid "Active"
+msgstr ""
+
+#: includes-import.php:199
+msgid "Add to existing words (remove duplicates)"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Alignment"
+msgstr ""
+
+#: includes-spam-control.php:53
+msgid "All"
+msgstr ""
+
+#: includes-boards.php:294
+msgid "All boards"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "All users"
+msgstr ""
+
+#: includes-turnstile.php:325
+msgid ""
+"Allowing submissions reduces bot protection during an outage. Only "
+"independently confirmed server connection errors or Cloudflare server "
+"errors qualify. Invalid keys, expired tokens and browser-only errors do "
+"not qualify. Other enabled spam checks and WordPress permissions remain "
+"active. Availability is rechecked with a short 15-second cache; temporary"
+" tickets expire after one minute."
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Always"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Appearance"
+msgstr ""
+
+#: includes-spam-control.php:49
+msgid ""
+"Applies only to new posts, replies and comments. Edits, views and "
+"deletions are excluded."
+msgstr ""
+
+#: includes-integrations.php:133 includes-integrations.php:166
+#: includes-turnstile.php:329
+msgid "Automatic"
+msgstr ""
+
+#: includes-integrations.php:136 socialbridge-submission-shield.php:374
+msgid "Automatic detection and protection"
+msgstr ""
+
+#: includes-integrations.php:140
+msgid ""
+"Automatically enable blocked word protection for newly activated "
+"compatible plugins"
+msgstr ""
+
+#: includes-boards.php:285
+msgid "Based on KBoard 6.8.2. Comment module:"
+msgstr ""
+
+#: includes-boards.php:285
+msgid ""
+"Based on the MangBoard 2.5.1 default API. Custom skins and extended APIs "
+"are supported only if they use the same hooks."
+msgstr ""
+
+#: socialbridge-submission-shield.php:421
+msgid "Based on the saved list"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Before saving (recommended)"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Before starting a post"
+msgstr ""
+
+#: includes-spam-control.php:52
+msgid "Block identical titles and content"
+msgstr ""
+
+#: includes-boards.php:299 includes-spam-control.php:53
+msgid "Block message"
+msgstr ""
+
+#: includes-turnstile.php:324
+msgid "Block submissions (recommended)"
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Blocked word check"
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Blocked word detected"
+msgstr ""
+
+#: socialbridge-submission-shield.php:372
+#: socialbridge-submission-shield.php:442
+msgid "Blocked word list"
+msgstr ""
+
+#: socialbridge-submission-shield.php:417
+msgid "Blocked word list saved."
+msgstr ""
+
+#. translators: %s: comma-separated list of supported plugins.
+#: includes-integrations.php:96
+#, python-format
+msgid "Blocked word protection automatically enabled for: %s."
+msgstr ""
+
+#: includes-integrations.php:147
+msgid "Blocked word protection status"
+msgstr ""
+
+#: socialbridge-submission-shield.php:367
+msgid "Blocked words"
+msgstr ""
+
+#: socialbridge-submission-shield.php:246
+#: socialbridge-submission-shield.php:333
+msgid "Blocked words found:"
+msgstr ""
+
+#: includes-import.php:182
+#, python-format
+msgid "Blocked words saved: %d."
+msgstr ""
+
+#: socialbridge-submission-shield.php:399
+msgid "Blocked words · Board protection · Turnstile · Spam protection"
+msgstr ""
+
+#: includes-boards.php:296
+msgid "Board ID"
+msgstr ""
+
+#: includes-boards.php:284
+msgid "Board detected"
+msgstr ""
+
+#: includes-boards.php:296
+msgid "Board name (internal identifier)"
+msgstr ""
+
+#: includes-boards.php:284
+msgid "Board not detected"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Board verification timing"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Both before writing and before saving"
+msgstr ""
+
+#: includes-turnstile.php:315
+msgid "Both keys saved (not necessarily verified)"
+msgstr ""
+
+#: includes-turnstile.php:259
+msgid "Both the Site Key and Secret Key are required to enable protection."
+msgstr ""
+
+#: socialbridge-submission-shield.php:406
+msgid "Bug reports and inquiries:"
+msgstr ""
+
+#: includes-boards.php:8
+msgid ""
+"Cannot save because blocked words were found. Edit the text or request "
+"removal of the blocked words."
+msgstr ""
+
+#: includes-sbfe.php:42
+msgid "Cannot save because blocked words were found. Edit these words: "
+msgstr ""
+
+#: includes-sbfe.php:32
+#, python-format
+msgid ""
+"Cannot save the post because blocked words were found: %s. Return to the "
+"previous page and edit the content."
+msgstr ""
+
+#: includes-integrations.php:192
+msgid ""
+"Cannot submit because blocked words were found. Edit the text and try "
+"again."
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Center"
+msgstr ""
+
+#: includes-boards.php:293
+msgid "Check all boards or only selected boards."
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check comments and replies"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check edits to existing posts and comments"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check guests"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check members (including administrators)"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check post content"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Check post titles"
+msgstr ""
+
+#: includes-turnstile.php:207
+msgid "Check service availability"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Check users"
+msgstr ""
+
+#: includes-boards.php:283
+msgid "Check whether the separate plugin is installed and active."
+msgstr ""
+
+#: includes-turnstile.php:206
+msgid "Check your Turnstile settings or connection."
+msgstr ""
+
+#: includes-turnstile.php:208
+msgid "Checking service availability on the server."
+msgstr ""
+
+#: includes-turnstile.php:276
+msgid "Checking the token with Cloudflare Siteverify…"
+msgstr ""
+
+#: includes-turnstile.php:311
+msgid "Choose Managed mode (recommended), then create the widget."
+msgstr ""
+
+#: socialbridge-submission-shield.php:476
+msgid "Choose Turnstile protection targets in its own tab."
+msgstr ""
+
+#: includes-spam-control.php:148
+msgid ""
+"Choose whether to associate new protection events with authenticated "
+"WordPress accounts. Existing anonymous records cannot be identified "
+"retroactively."
+msgstr ""
+
+#: includes-spam-control.php:172
+msgid "Clear protection log"
+msgstr ""
+
+#: socialbridge-submission-shield.php:330
+msgid "Close"
+msgstr ""
+
+#: includes-turnstile.php:54
+msgid "Cloudflare Siteverify returned a server error. Try again later."
+msgstr ""
+
+#: includes-turnstile.php:291
+msgid "Cloudflare Turnstile · General settings"
+msgstr ""
+
+#: socialbridge-submission-shield.php:425
+msgid "Cloudflare Turnstile · WordPress registration"
+msgstr ""
+
+#: includes-turnstile.php:48
+msgid "Cloudflare did not receive a response token."
+msgstr ""
+
+#: includes-turnstile.php:50
+msgid "Cloudflare rejected the verification request. Check the configuration."
+msgstr ""
+
+#: includes-turnstile.php:57
+msgid ""
+"Cloudflare rejected the verification. Check the keys, domain and "
+"challenge."
+msgstr ""
+
+#: includes-turnstile.php:55
+msgid ""
+"Cloudflare returned an unexpected HTTP status. Check server connectivity "
+"and configuration."
+msgstr ""
+
+#: includes-turnstile.php:56
+msgid ""
+"Cloudflare returned an unexpected response. Retry or check server "
+"connectivity."
+msgstr ""
+
+#: includes-turnstile.php:323 socialbridge-submission-shield.php:377
+msgid "Cloudflare service outage policy"
+msgstr ""
+
+#: includes-turnstile.php:8 includes-turnstile.php:9
+msgid "Complete security verification and try again."
+msgstr ""
+
+#: includes-turnstile.php:197
+msgid "Complete security verification before saving."
+msgstr ""
+
+#: includes-turnstile.php:196
+msgid "Complete security verification before writing."
+msgstr ""
+
+#: includes-turnstile.php:44
+msgid "Complete the security challenge first."
+msgstr ""
+
+#: includes-turnstile.php:275
+msgid "Complete the test challenge below."
+msgstr ""
+
+#: includes-integrations.php:97
+msgid ""
+"Configure a blocked word list and test each integration. Turnstile "
+"settings are unchanged."
+msgstr ""
+
+#: includes-boards.php:290
+msgid "Configure each board independently. The shared blocked word list is used."
+msgstr ""
+
+#: socialbridge-submission-shield.php:425
+msgid "Configured"
+msgstr ""
+
+#: includes-turnstile.php:294
+msgid "Configured · enter only to change"
+msgstr ""
+
+#: includes-import.php:201
+msgid "Confirm import"
+msgstr ""
+
+#: includes-migration.php:32
+msgid "Confirm the import and deactivate the old plugin first."
+msgstr ""
+
+#: includes-turnstile.php:316
+msgid "Connection status:"
+msgstr ""
+
+#: includes-turnstile.php:312
+msgid ""
+"Copy the Site Key and Secret Key into the settings above and save. Do not"
+" share the Secret Key."
+msgstr ""
+
+#: includes-turnstile.php:117
+msgid "Could not create a temporary verification ticket. Retry."
+msgstr ""
+
+#: includes-turnstile.php:192
+msgid ""
+"Could not load the security verification script. Check your network or "
+"blocking extensions."
+msgstr ""
+
+#: includes-turnstile.php:277
+msgid ""
+"Could not load the test widget. Check connectivity, browser extensions or"
+" Content Security Policy."
+msgstr ""
+
+#: includes-import.php:97
+msgid "Could not open the XLSX file."
+msgstr ""
+
+#: includes-import.php:125
+msgid "Could not read XLSX sheet data."
+msgstr ""
+
+#: includes-import.php:112
+msgid "Could not read the XLSX string data."
+msgstr ""
+
+#: includes-import.php:44
+msgid "Could not read the file."
+msgstr ""
+
+#: includes-spam-control.php:52
+msgid ""
+"Counts submission attempts per board using member IDs or a pseudonymous "
+"hash of guest IP and browser information. Limits are not fully atomic "
+"across simultaneous requests; attempts may count even if another plugin "
+"rejects the save."
+msgstr ""
+
+#: socialbridge-submission-shield.php:373
+msgid "Coverage"
+msgstr ""
+
+#: includes-spam-control.php:46
+msgid "DELETE"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Dark"
+msgstr ""
+
+#: socialbridge-submission-shield.php:50
+msgid ""
+"Deactivate SB AI Spam Guard before activating SocialBridge Submission "
+"Shield. Do not delete the old plugin before importing its settings."
+msgstr ""
+
+#: socialbridge-submission-shield.php:24
+msgid ""
+"Deactivate SB Spam Guard before activating SocialBridge Submission "
+"Shield. Do not delete the previous plugin using WordPress because the "
+"settings are shared."
+msgstr ""
+
+#: includes-migration.php:19
+msgid ""
+"Deactivate the old plugin without deleting it. Import only if these "
+"settings belong to your previous SB AI Spam Guard installation. Existing "
+"new settings are not overwritten."
+msgstr ""
+
+#: includes-spam-control.php:97
+msgid "Deleted or unavailable user"
+msgstr ""
+
+#: socialbridge-submission-shield.php:377
+msgid "Design and messages"
+msgstr ""
+
+#: includes-integrations.php:136
+msgid ""
+"Detect compatible plugins and enable shared blocked word checks without "
+"changing Turnstile, login, rate limit or duplicate settings."
+msgstr ""
+
+#: includes-boards.php:285
+msgid "Detected"
+msgstr ""
+
+#: includes-boards.php:299
+msgid "Detected words are automatically appended to the message."
+msgstr ""
+
+#: includes-boards.php:286
+msgid ""
+"Detection does not verify blocking. Unconfigured integrations can be "
+"enabled automatically; saved board settings take priority. Test "
+"protection on a test board."
+msgstr ""
+
+#: includes-integrations.php:133 socialbridge-submission-shield.php:423
+#: socialbridge-submission-shield.php:424
+msgid "Disabled"
+msgstr ""
+
+#: includes-spam-control.php:156
+msgid "Display name"
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Duplicate submission"
+msgstr ""
+
+#: includes-turnstile.php:296
+msgid ""
+"Each site uses its own Cloudflare account and keys. Cloudflare DNS or "
+"proxying is not required."
+msgstr ""
+
+#: includes-integrations.php:173
+msgid ""
+"Elementor Pro checks text and textarea fields before submission. SB CPT "
+"Frontend Editor checks titles and content. WordPress publication checks "
+"remain independent. Detection does not guarantee compatibility with "
+"custom forms or board skins."
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "Elementor Pro forms"
+msgstr ""
+
+#: includes-turnstile.php:292
+msgid "Enable Turnstile"
+msgstr ""
+
+#: includes-boards.php:279
+msgid "Enable pre-save protection"
+msgstr ""
+
+#: includes-spam-control.php:50
+msgid "Enable spam protection"
+msgstr ""
+
+#: includes-integrations.php:133 socialbridge-submission-shield.php:423
+#: socialbridge-submission-shield.php:424
+msgid "Enabled"
+msgstr ""
+
+#: socialbridge-submission-shield.php:463
+msgid ""
+"English letters are matched case-insensitively, using English letter and "
+"number boundaries. Duplicate words are removed when saved. Searches use "
+"the current edited list; save to confirm sorting."
+msgstr ""
+
+#: includes-spam-control.php:172
+msgid "Enter DELETE to clear all records"
+msgstr ""
+
+#: includes-turnstile.php:294
+msgid "Enter Secret Key"
+msgstr ""
+
+#: socialbridge-submission-shield.php:455
+msgid "Enter a search term or choose ascending sort."
+msgstr ""
+
+#: socialbridge-submission-shield.php:307
+msgid "Enter a search term."
+msgstr ""
+
+#: includes-turnstile.php:310
+msgid ""
+"Enter a widget name, choose Rest of World for the global endpoint used by"
+" this plugin, and add the hostnames where the forms will run (without "
+"https:// or paths)."
+msgstr ""
+
+#: includes-boards.php:269
+msgid "Enter at least one board ID or name."
+msgstr ""
+
+#: socialbridge-submission-shield.php:457
+msgid ""
+"Enter one blocked word per line.\n"
+"\n"
+"Example:\n"
+"casino\n"
+"gambling\n"
+"spam ads"
+msgstr ""
+
+#: includes-boards.php:298
+msgid ""
+"Enter the board_name values from MangBoard administration. Internal "
+"management tables are excluded."
+msgstr ""
+
+#: includes-spam-control.php:46
+msgid "Enter the deletion confirmation text."
+msgstr ""
+
+#: socialbridge-submission-shield.php:438
+msgid "Enter words or phrases to block from publication, one per line."
+msgstr ""
+
+#: includes-turnstile.php:200
+msgid "Entry verification complete"
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Entry verification failed"
+msgstr ""
+
+#: includes-spam-control.php:53
+msgid "Exclude administrators"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Exclude administrators (manage_options)"
+msgstr ""
+
+#: includes-turnstile.php:314
+msgid "Expected WordPress hostnames:"
+msgstr ""
+
+#: includes-import.php:206
+msgid "File to import"
+msgstr ""
+
+#: includes-import.php:149 includes-import.php:153
+msgid "File upload failed."
+msgstr ""
+
+#: includes-boards.php:298
+msgid "Find numeric IDs in KBoard administration."
+msgstr ""
+
+#: socialbridge-submission-shield.php:377
+msgid "General settings"
+msgstr ""
+
+#: includes-spam-control.php:53 includes-spam-control.php:91
+#: includes-turnstile.php:328
+msgid "Guest"
+msgstr ""
+
+#: socialbridge-submission-shield.php:470
+msgid "How it works and what is covered"
+msgstr ""
+
+#: includes-turnstile.php:308
+msgid "How to obtain and configure keys"
+msgstr ""
+
+#: includes-migration.php:23
+msgid "I confirm these are my legacy settings."
+msgstr ""
+
+#: includes-turnstile.php:324
+msgid "If Siteverify is unavailable"
+msgstr ""
+
+#: includes-spam-control.php:110
+msgid ""
+"If account identification is enabled, protection events store the "
+"authenticated WordPress user ID locally, together with the event time, "
+"type, target and reason. Up to 200 events are retained. Administrators "
+"can clear the log or disable identification to remove account "
+"associations. Usernames are resolved from WordPress when viewing the log;"
+" attempted login names, raw IP addresses, passwords and submitted content"
+" are not recorded by this feature."
+msgstr ""
+
+#: includes-import.php:185 socialbridge-submission-shield.php:467
+msgid "Import blocked words"
+msgstr ""
+
+#: socialbridge-submission-shield.php:372
+msgid "Import file"
+msgstr ""
+
+#: includes-migration.php:18
+msgid "Import legacy SB AI Spam Guard settings"
+msgstr ""
+
+#: includes-migration.php:24
+msgid "Import legacy settings"
+msgstr ""
+
+#: includes-import.php:195
+msgid "Import preview:"
+msgstr ""
+
+#: includes-turnstile.php:327
+msgid ""
+"Independent of blocked word settings. Edit protection is disabled by "
+"default. Enabling verification may block AJAX quick edits or bulk edits "
+"without a dedicated form. KBoard and MangBoard share the board scope from"
+" their protection tabs."
+msgstr ""
+
+#: includes-integrations.php:156
+msgid "Installed, inactive or dependency unavailable"
+msgstr ""
+
+#: includes-integrations.php:97 socialbridge-submission-shield.php:367
+msgid "Integration settings"
+msgstr ""
+
+#: includes-boards.php:283 socialbridge-submission-shield.php:375
+#: socialbridge-submission-shield.php:376
+msgid "Integration status"
+msgstr ""
+
+#: includes-import.php:102
+msgid "Invalid XLSX archive."
+msgstr ""
+
+#: includes-boards.php:262
+msgid "Invalid board type."
+msgstr ""
+
+#: includes-import.php:173
+msgid "Invalid request."
+msgstr ""
+
+#: includes-import.php:39
+msgid "Invalid uploaded file."
+msgstr ""
+
+#: socialbridge-submission-shield.php:332
+msgid "It contains blocked words."
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "KBoard comment edits"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "KBoard comments and replies"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "KBoard new posts and replies"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "KBoard post edits"
+msgstr ""
+
+#: socialbridge-submission-shield.php:423
+msgid "KBoard pre-save checks"
+msgstr ""
+
+#: socialbridge-submission-shield.php:367
+#: socialbridge-submission-shield.php:423
+msgid "KBoard protection"
+msgstr ""
+
+#: includes-turnstile.php:315
+msgid "Key registration:"
+msgstr ""
+
+#: includes-turnstile.php:296 socialbridge-submission-shield.php:377
+msgid "Key setup and connection test"
+msgstr ""
+
+#: socialbridge-submission-shield.php:404
+msgid "Last updated:"
+msgstr ""
+
+#: includes-turnstile.php:294
+msgid ""
+"Leave the secret key blank to retain its current value. Save both keys "
+"and run the connection test before enabling protection. If login is "
+"blocked, temporarily set SBSPAMGUARD_DISABLE_TURNSTILE to true in wp-"
+"config.php."
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Left"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Light"
+msgstr ""
+
+#: includes-spam-control.php:51
+msgid "Limit repeated submissions"
+msgstr ""
+
+#: socialbridge-submission-shield.php:378
+msgid "Limit settings"
+msgstr ""
+
+#: includes-spam-control.php:160
+msgid "Link identified users to the user edit screen when permitted"
+msgstr ""
+
+#: socialbridge-submission-shield.php:315
+msgid "List changed. Save after searching or sorting."
+msgstr ""
+
+#: includes-turnstile.php:274
+msgid "Loading the Cloudflare test widget…"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Log verification failures"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Logged-in members"
+msgstr ""
+
+#: includes-spam-control.php:156
+msgid "Login username"
+msgstr ""
+
+#: includes-spam-control.php:156
+msgid "Login username and display name"
+msgstr ""
+
+#: socialbridge-submission-shield.php:477
+msgid ""
+"Manage automatic detection in Integration settings and board-specific "
+"scope in the KBoard and MangBoard tabs. Other external boards, custom "
+"fields and direct database writes are not covered."
+msgstr ""
+
+#: includes-integrations.php:142 socialbridge-submission-shield.php:438
+msgid "Manage blocked words and phrases"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "MangBoard comment edits"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "MangBoard comments and replies"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "MangBoard new posts and replies"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "MangBoard post edits"
+msgstr ""
+
+#: socialbridge-submission-shield.php:424
+msgid "MangBoard pre-save checks"
+msgstr ""
+
+#: socialbridge-submission-shield.php:367
+#: socialbridge-submission-shield.php:424
+msgid "MangBoard protection"
+msgstr ""
+
+#: includes-integrations.php:166
+msgid "Manual setting"
+msgstr ""
+
+#: socialbridge-submission-shield.php:314
+#, python-format
+msgid "Matches: %s · Use Search to jump to a match."
+msgstr ""
+
+#: includes-spam-control.php:53 includes-spam-control.php:93
+msgid "Member"
+msgstr ""
+
+#: includes-spam-control.php:95
+msgid "Member (ID not recorded)"
+msgstr ""
+
+#: includes-spam-control.php:156
+msgid "Member / guest"
+msgstr ""
+
+#: socialbridge-submission-shield.php:375
+#: socialbridge-submission-shield.php:376
+msgid "Messages"
+msgstr ""
+
+#: includes-spam-control.php:161
+msgid ""
+"Names are looked up from current WordPress accounts. Independent board "
+"accounts without a WordPress login cannot be identified by this feature."
+msgstr ""
+
+#: socialbridge-submission-shield.php:451
+msgid "Next search result"
+msgstr ""
+
+#: socialbridge-submission-shield.php:451
+msgid "Next ↓"
+msgstr ""
+
+#: includes-import.php:143
+msgid "No XLSX worksheets were found."
+msgstr ""
+
+#: includes-integrations.php:142 includes-integrations.php:162
+#: socialbridge-submission-shield.php:422
+msgid "No blocked words configured"
+msgstr ""
+
+#: includes-import.php:163
+msgid "No blocked words to import."
+msgstr ""
+
+#: socialbridge-submission-shield.php:308
+msgid "No matching blocked words."
+msgstr ""
+
+#: includes-spam-control.php:170
+msgid "No records"
+msgstr ""
+
+#: socialbridge-submission-shield.php:425
+msgid "Not configured"
+msgstr ""
+
+#: socialbridge-submission-shield.php:423
+#: socialbridge-submission-shield.php:424
+msgid "Not detected"
+msgstr ""
+
+#: includes-boards.php:285
+msgid "Not detected (separate KBoard Comments required)"
+msgstr ""
+
+#: includes-integrations.php:156
+msgid "Not installed"
+msgstr ""
+
+#: includes-turnstile.php:316
+msgid "Not tested for the current keys and hostname"
+msgstr ""
+
+#: socialbridge-submission-shield.php:335
+msgid "OK"
+msgstr ""
+
+#: includes-spam-control.php:153
+msgid ""
+"Off by default. Disabling and saving removes account IDs from existing "
+"records while retaining anonymous events. No usernames entered in failed "
+"login or registration forms are recorded."
+msgstr ""
+
+#: includes-turnstile.php:306
+msgid "Official key setup guide"
+msgstr ""
+
+#: includes-turnstile.php:315
+msgid "One or both keys are missing"
+msgstr ""
+
+#: includes-import.php:157
+msgid "Only XLSX, CSV and TXT files are allowed."
+msgstr ""
+
+#: includes-import.php:155
+msgid "Only files up to 5 MB are allowed."
+msgstr ""
+
+#: includes-turnstile.php:305
+msgid "Open Cloudflare dashboard"
+msgstr ""
+
+#: includes-import.php:147 includes-import.php:169
+msgid "Permission denied."
+msgstr ""
+
+#: includes-integrations.php:156
+msgid "Plugin active"
+msgstr ""
+
+#: includes-integrations.php:146
+msgid "Plugin status"
+msgstr ""
+
+#: includes-spam-control.php:166
+msgid ""
+"Post content, passwords, verification tokens and IP addresses are not "
+"recorded. Some events may be missed during concurrent requests."
+msgstr ""
+
+#: socialbridge-submission-shield.php:422
+msgid "Post publication checks"
+msgstr ""
+
+#: socialbridge-submission-shield.php:422
+msgid "Posts · Pages · CPTs"
+msgstr ""
+
+#: includes-turnstile.php:195
+msgid "Preparing security verification again."
+msgstr ""
+
+#: includes-turnstile.php:193
+msgid "Preparing security verification."
+msgstr ""
+
+#: socialbridge-submission-shield.php:450
+msgid "Previous search result"
+msgstr ""
+
+#: socialbridge-submission-shield.php:450
+msgid "Previous ↑"
+msgstr ""
+
+#: socialbridge-submission-shield.php:428
+msgid "Primary settings menu"
+msgstr ""
+
+#: includes-boards.php:293
+msgid "Protected boards"
+msgstr ""
+
+#: includes-integrations.php:164
+msgid "Protection active"
+msgstr ""
+
+#: includes-boards.php:284 includes-integrations.php:158
+msgid "Protection disabled"
+msgstr ""
+
+#: includes-boards.php:284
+msgid "Protection enabled"
+msgstr ""
+
+#: includes-spam-control.php:123 socialbridge-submission-shield.php:367
+#: socialbridge-submission-shield.php:379
+msgid "Protection log"
+msgstr ""
+
+#: includes-spam-control.php:148 socialbridge-submission-shield.php:379
+msgid "Protection log user settings"
+msgstr ""
+
+#: includes-integrations.php:148
+msgid "Protection mode"
+msgstr ""
+
+#: includes-integrations.php:160
+msgid "Protection pending"
+msgstr ""
+
+#: socialbridge-submission-shield.php:375
+#: socialbridge-submission-shield.php:376
+msgid "Protection scope"
+msgstr ""
+
+#: includes-boards.php:290
+msgid "Protection scope and checks"
+msgstr ""
+
+#: includes-boards.php:282
+msgid "Protection settings saved."
+msgstr ""
+
+#: includes-integrations.php:172
+msgid ""
+"Protection status reflects the current settings and blocked word list, "
+"not a live blocking test. Board-specific rules still apply."
+msgstr ""
+
+#: includes-integrations.php:145 includes-turnstile.php:327
+#: socialbridge-submission-shield.php:377
+#: socialbridge-submission-shield.php:378
+msgid "Protection targets"
+msgstr ""
+
+#: includes-spam-control.php:53
+msgid "Protection targets and messages"
+msgstr ""
+
+#: socialbridge-submission-shield.php:329
+msgid "Publishing blocked"
+msgstr ""
+
+#: socialbridge-submission-shield.php:245
+msgid "Publishing was blocked because blocked words were found."
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Rate limit"
+msgstr ""
+
+#: includes-spam-control.php:49
+msgid "Rate limits and duplicate submission protection"
+msgstr ""
+
+#: includes-import.php:206
+msgid "Read file and preview"
+msgstr ""
+
+#: includes-spam-control.php:127 includes-spam-control.php:167
+msgid "Reason"
+msgstr ""
+
+#: includes-spam-control.php:166
+msgid "Recent protection events (up to 200)"
+msgstr ""
+
+#: includes-spam-control.php:152
+msgid "Record authenticated WordPress user IDs"
+msgstr ""
+
+#: includes-spam-control.php:53
+msgid "Record spam limits and blocked word events"
+msgstr ""
+
+#: socialbridge-submission-shield.php:421
+msgid "Registered blocked words"
+msgstr ""
+
+#: socialbridge-submission-shield.php:425
+msgid "Registration protection"
+msgstr ""
+
+#: socialbridge-submission-shield.php:247
+msgid "Remove or edit the blocked words to publish."
+msgstr ""
+
+#: includes-spam-control.php:3 includes-spam-control.php:4
+msgid ""
+"Repeated or identical submissions are not allowed within a short period. "
+"Try again later."
+msgstr ""
+
+#: includes-import.php:201
+msgid "Replace all existing blocked words?"
+msgstr ""
+
+#: includes-import.php:200
+msgid "Replace the entire existing word list"
+msgstr ""
+
+#: includes-boards.php:292
+msgid ""
+"Replies are treated as new posts. Disabling edit checks excludes edits to"
+" existing posts and comments. Administrators are not exempt by default."
+msgstr ""
+
+#: socialbridge-submission-shield.php:452
+msgid "Reset"
+msgstr ""
+
+#: socialbridge-submission-shield.php:311
+msgid "Result %1$s / %2$s · Line %3$s"
+msgstr ""
+
+#: includes-turnstile.php:194
+msgid "Retry security verification"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Right"
+msgstr ""
+
+#: includes-turnstile.php:313
+msgid ""
+"Run the connection test below before enabling login or other protection "
+"targets."
+msgstr ""
+
+#: includes-turnstile.php:327
+msgid ""
+"SB Board and the installed KBoard Comments module have not been verified."
+" Elementor protection targets all Form widgets; test compatibility with "
+"your installed version."
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "SB CPT Frontend Editor edits"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "SB CPT Frontend Editor new posts"
+msgstr ""
+
+#: includes-boards.php:301
+#, python-format
+msgid "Save %s protection settings"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Save Turnstile settings"
+msgstr ""
+
+#: includes-boards.php:77
+msgid "Save blocked"
+msgstr ""
+
+#: socialbridge-submission-shield.php:464
+msgid "Save blocked word list"
+msgstr ""
+
+#: includes-turnstile.php:43
+msgid "Save both Turnstile keys first."
+msgstr ""
+
+#: includes-integrations.php:174
+msgid "Save integration settings"
+msgstr ""
+
+#: includes-spam-control.php:162
+msgid "Save log settings"
+msgstr ""
+
+#: includes-spam-control.php:53
+msgid "Save spam protection settings"
+msgstr ""
+
+#: includes-turnstile.php:273
+msgid "Save the keys before testing."
+msgstr ""
+
+#: socialbridge-submission-shield.php:449
+msgid "Search"
+msgstr ""
+
+#: socialbridge-submission-shield.php:447
+#: socialbridge-submission-shield.php:448
+msgid "Search blocked words"
+msgstr ""
+
+#: socialbridge-submission-shield.php:316
+msgid "Search reset."
+msgstr ""
+
+#: socialbridge-submission-shield.php:433
+msgid "Secondary quick navigation"
+msgstr ""
+
+#: includes-turnstile.php:294
+msgid "Secret Key"
+msgstr ""
+
+#: includes-turnstile.php:198
+msgid "Security verification complete"
+msgstr ""
+
+#: includes-turnstile.php:205
+#, python-format
+msgid "Security verification error%s. Try again."
+msgstr ""
+
+#: includes-turnstile.php:148
+msgid "Security verification is temporarily unavailable. Please try again later."
+msgstr ""
+
+#: includes-turnstile.php:202
+msgid "Security verification timed out. Try again."
+msgstr ""
+
+#: includes-boards.php:295
+msgid "Selected boards only"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Selected roles"
+msgstr ""
+
+#: includes-boards.php:298
+msgid "Separate with commas or spaces."
+msgstr ""
+
+#: includes-integrations.php:149 includes-integrations.php:167
+#: socialbridge-submission-shield.php:261
+msgid "Settings"
+msgstr ""
+
+#: includes-boards.php:269 includes-spam-control.php:46
+#: includes-turnstile.php:259
+msgid "Settings error"
+msgstr ""
+
+#: includes-turnstile.php:291
+msgid ""
+"Shares the existing registration keys. Configure the widget type "
+"(Managed, Non-interactive or Invisible) in the Cloudflare dashboard."
+msgstr ""
+
+#: includes-turnstile.php:309
+msgid "Sign in to Cloudflare, open Turnstile and select Add widget."
+msgstr ""
+
+#: includes-turnstile.php:293
+msgid "Site Key"
+msgstr ""
+
+#: includes-turnstile.php:42
+msgid "Site Key, Secret Key, hostname and server verification passed."
+msgstr ""
+
+#: socialbridge-submission-shield.php:411
+msgid "SocialBridge Development Team"
+msgstr ""
+
+#: includes-sbfe.php:33
+msgid "SocialBridge Submission Shield - Blocked words"
+msgstr ""
+
+#: socialbridge-submission-shield.php:47
+msgid "SocialBridge Submission Shield requires the PHP mbstring extension."
+msgstr ""
+
+#: socialbridge-submission-shield.php:245
+msgid "SocialBridge Submission Shield:"
+msgstr ""
+
+#: socialbridge-submission-shield.php:445
+msgid "Sort ascending ↑"
+msgstr ""
+
+#: socialbridge-submission-shield.php:445
+msgid "Sort in ascending order"
+msgstr ""
+
+#: socialbridge-submission-shield.php:319
+#, python-format
+msgid "Sorted %s items in ascending order. Save the list to confirm."
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Spam protection"
+msgstr ""
+
+#: socialbridge-submission-shield.php:367
+msgid "Spam protection settings"
+msgstr ""
+
+#: includes-spam-control.php:126 includes-spam-control.php:167
+msgid "Target"
+msgstr ""
+
+#: socialbridge-submission-shield.php:375
+#: socialbridge-submission-shield.php:376
+msgid "Target boards"
+msgstr ""
+
+#: includes-turnstile.php:324
+msgid "Temporarily allow submissions after server-side outage confirmation"
+msgstr ""
+
+#: includes-turnstile.php:209
+msgid "Temporary service outage confirmed. Submit within one minute."
+msgstr ""
+
+#: includes-turnstile.php:318
+msgid "Test saved keys"
+msgstr ""
+
+#: includes-turnstile.php:45
+msgid "The Secret Key is invalid. Check or rotate it in Cloudflare."
+msgstr ""
+
+#: includes-turnstile.php:46
+msgid "The Secret Key is missing."
+msgstr ""
+
+#: includes-turnstile.php:321
+msgid ""
+"The Secret Key is stored in the WordPress database but never prefilled in"
+" HTML, sent to browser scripts or included in test results. Protect "
+"database backups and rotate a compromised key in Cloudflare."
+msgstr ""
+
+#: includes-turnstile.php:280
+msgid "The Site Key is invalid or disabled. Check the Cloudflare dashboard."
+msgstr ""
+
+#: includes-turnstile.php:211
+msgid "The Site Key is invalid or disabled. Contact the site administrator."
+msgstr ""
+
+#: includes-turnstile.php:53
+msgid ""
+"The WordPress server could not reach Cloudflare Siteverify. Check "
+"outbound HTTPS, DNS and TLS."
+msgstr ""
+
+#: includes-import.php:104
+msgid "The XLSX contains a disallowed internal file."
+msgstr ""
+
+#: socialbridge-submission-shield.php:334
+msgid "The post remains a draft until the blocked words are removed or edited."
+msgstr ""
+
+#: includes-import.php:176
+msgid "The preview expired. Select the file again."
+msgstr ""
+
+#: includes-turnstile.php:286
+msgid "The saved test status will also appear after reloading this page."
+msgstr ""
+
+#: includes-turnstile.php:191
+msgid ""
+"The security verification script did not initialize in time. Check your "
+"network or script optimization settings."
+msgstr ""
+
+#: includes-turnstile.php:279
+msgid "The test challenge expired. Run the test again."
+msgstr ""
+
+#: includes-turnstile.php:278
+msgid "The test request failed. Reload the page and retry."
+msgstr ""
+
+#: includes-turnstile.php:320
+msgid ""
+"The test uses a real one-time challenge and server verification, even "
+"when protection is disabled. It does not change protection settings or "
+"permit submissions. The saved result is historical, not a continuous "
+"health check."
+msgstr ""
+
+#: includes-turnstile.php:49
+msgid "The token has expired or has already been used. Retry the challenge."
+msgstr ""
+
+#: includes-turnstile.php:47
+msgid ""
+"The token is invalid or the keys do not belong to the same widget. Retry "
+"and check both keys."
+msgstr ""
+
+#: includes-import.php:106
+msgid "The uncompressed XLSX file is too large."
+msgstr ""
+
+#: includes-turnstile.php:52
+msgid "The verification action does not match. Retry the challenge."
+msgstr ""
+
+#: includes-turnstile.php:213 includes-turnstile.php:282
+msgid "The verification frame could not load. Check your browser or network."
+msgstr ""
+
+#: includes-turnstile.php:51
+msgid ""
+"The verified hostname does not match the WordPress home or site URL. "
+"Check Hostname Management."
+msgstr ""
+
+#: includes-turnstile.php:283
+msgid ""
+"The widget could not complete verification. Check the Cloudflare error "
+"code and retry."
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Theme"
+msgstr ""
+
+#: includes-turnstile.php:281
+msgid ""
+"This domain is not authorized in Turnstile. Add the hostname in "
+"Cloudflare."
+msgstr ""
+
+#: includes-turnstile.php:212
+msgid ""
+"This domain is not authorized in Turnstile. Contact the site "
+"administrator."
+msgstr ""
+
+#: socialbridge-submission-shield.php:331
+msgid "This post cannot be published."
+msgstr ""
+
+#: includes-spam-control.php:124 includes-spam-control.php:167
+msgid "Time (site time zone)"
+msgstr ""
+
+#: socialbridge-submission-shield.php:472
+msgid ""
+"Titles, content and excerpts of posts, pages and custom post types are "
+"checked on the server before publication."
+msgstr ""
+
+#: includes-import.php:62
+msgid "Too many CSV fields in one row."
+msgstr ""
+
+#: includes-import.php:99
+msgid "Too many XLSX archive entries."
+msgstr ""
+
+#: includes-integrations.php:141
+msgid ""
+"Turning this off stops new automatic activations. Previously enabled "
+"protections and manual settings remain unchanged. Inactive plugins are "
+"not protected until reactivated."
+msgstr ""
+
+#: includes-turnstile.php:289
+msgid "Turnstile settings saved."
+msgstr ""
+
+#: includes-turnstile.php:58
+msgid ""
+"Turnstile temporarily bypassed because the server could not reach or "
+"validate with Siteverify."
+msgstr ""
+
+#: includes-spam-control.php:125 includes-spam-control.php:167
+msgid "Type"
+msgstr ""
+
+#: includes-import.php:75
+msgid "Unclosed quoted CSV field."
+msgstr ""
+
+#: includes-spam-control.php:92
+msgid "Unknown user"
+msgstr ""
+
+#: includes-spam-control.php:154
+msgid "User display format"
+msgstr ""
+
+#: includes-spam-control.php:53 includes-spam-control.php:167
+msgid "Users"
+msgstr ""
+
+#: socialbridge-submission-shield.php:377
+msgid "Users and timing"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid "Users and verification timing"
+msgstr ""
+
+#: includes-turnstile.php:328
+msgid ""
+"Verification before writing unlocks the form using a one-time server "
+"ticket valid for 30 minutes. It does not block page access. WordPress "
+"login, registration, comments and Elementor support verification before "
+"submission only. Login and registration ignore role filters. Turnstile "
+"and rate limits use WordPress login status. Users logged in only through "
+"MangBoard are treated as guests."
+msgstr ""
+
+#: includes-turnstile.php:139
+msgid "Verification does not apply to this target."
+msgstr ""
+
+#: includes-turnstile.php:201
+msgid "Verification expired; checking again."
+msgstr ""
+
+#: includes-spam-control.php:56
+msgid "Verification failed"
+msgstr ""
+
+#: includes-turnstile.php:285 includes-turnstile.php:316
+msgid "Verification failed (last test)"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Verification failure message"
+msgstr ""
+
+#: includes-turnstile.php:284 includes-turnstile.php:316
+msgid "Verified successfully (last test)"
+msgstr ""
+
+#: includes-turnstile.php:199
+msgid "Verifying on the server."
+msgstr ""
+
+#: socialbridge-submission-shield.php:403
+msgid "Visit website"
+msgstr ""
+
+#: includes-boards.php:300
+msgid "Warning message"
+msgstr ""
+
+#: socialbridge-submission-shield.php:473
+msgid ""
+"When blocked words are found, publication is prevented and the post is "
+"saved as a draft. Supported editors display a warning."
+msgstr ""
+
+#: socialbridge-submission-shield.php:474
+msgid ""
+"When enabled, SB CPT Frontend Editor checks save requests and Elementor "
+"Pro checks text fields for blocked words."
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "When interaction is needed"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "When verification runs"
+msgstr ""
+
+#: includes-turnstile.php:329
+msgid "Widget design and messages"
+msgstr ""
+
+#: socialbridge-submission-shield.php:475
+msgid ""
+"WordPress and supported integration checks use the shared blocked word "
+"list."
+msgstr ""
+
+#: includes-spam-control.php:53 includes-turnstile.php:5
+msgid "WordPress comments"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "WordPress login"
+msgstr ""
+
+#: socialbridge-submission-shield.php:367
+msgid "WordPress protection"
+msgstr ""
+
+#: includes-turnstile.php:5
+msgid "WordPress registration"
+msgstr ""
+
+#: includes-spam-control.php:156
+msgid "WordPress user ID (number)"
+msgstr ""
+
+#: includes-import.php:94
+msgid "XLSX import requires the PHP ZipArchive and SimpleXML extensions."
+msgstr ""
+
+#: includes-import.php:185
+msgid ""
+"XLSX, CSV, TXT (up to 5 MB). Supports UTF-8 and Korean CP949/EUC-KR. "
+"Numeric blocked words are stored as strings."
+msgstr ""
+
+#: socialbridge-submission-shield.php:364
+msgid "You do not have permission to access this settings page."
+msgstr ""
+
+#: includes-boards.php:284
+msgid "· Shared blocked words:"
+msgstr ""
+
+#: socialbridge-submission-shield.php:486
+msgid "· SocialBridge Development Team"
+msgstr ""
+
